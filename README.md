@@ -21,10 +21,10 @@ The four-dimensional part of the program is organized into five milestones:
 | Milestone | Scope | Current Status |
 |---|---|---|
 | **M1** | **Unconditional 4D foundation:** Finite-source random-current non-intersection bounds, strict departure from mean-field susceptibility and correlation-length amplitudes ($t\chi_\beta \to \infty$, $\sqrt{t}\,\xi_\beta \to \infty$), sub-bubble specific heat, critical double-current IIC connectivity, improved bubble and two-point lower bounds, quantitative complex-angle positive spectral approximation, logarithmic growth window, and uniform near-circularity of the mass surface $h_\beta(n)/m_\beta \to 1$ without assuming $Z_* > 0$. | **Preliminary manuscript drafted** (unverified) |
-| **M2** | **Critical amplitude positivity:** Establish $Z_* = \lim_{|x|\to\infty} 4\pi^2 |x|^2 G_{\beta_c}(x) > 0$ and the sharp bubble scaling $B_\beta \asymp \log \chi_\beta$. | **Open** |
-| **M3** | **Mass-susceptibility matching and window OZ:** Prove $\chi_\beta M_\beta \to Z_*$ and uniform single-mass asymptotics $G_\beta(x) = Z_* \Gamma_4(|x|; m_\beta)(1 + o(1))$ on fixed and logarithmically growing windows. | **Open** (partial conditional reductions only) |
+| **M2** | **Critical amplitude positivity:** Establish $Z_*=\lim_{|x|\to\infty}4\pi^2|x|^2G_{\beta_c}(x)>0$ and the sharp bubble scaling $B_\beta\asymp\log\chi_\beta$. | **Open** |
+| **M3** | **Mass-susceptibility matching and window OZ:** Prove $\chi_{\beta}M_\beta\to Z_*$ and uniform single-mass asymptotics $G_\beta(x)=Z_*\Gamma_4(|x|;m_{\beta}(1+o(1))$ on fixed and logarithmically growing windows. | **Open** (partial conditional reductions only) |
 | **M4** | **Full-distance directional OZ decay:** Extend uniform OZ decay to arbitrary distances $m_\beta |x| \to \infty$ across all directions $n \in \mathbb{S}^3$ (requiring lowest-atom saturation, uniform curvature control of $\partial\Omega_\beta$, and a coarse-grained renewal framework at scale $\xi_\beta$, parallel to the lace-expansion-free $d \ge 5$ goal). | **Open** |
-| **M5** | **Sharp bare-temperature logarithmic corrections:** Establish the conjectured scaling $\chi_\beta \sim A_\chi t^{-1}(\log t^{-1})^{1/3}$ and $\xi_\beta \sim A_\xi t^{-1/2}(\log t^{-1})^{1/6}$. | **Open** |
+| **M5** | **Sharp bare-temperature logarithmic corrections:** Establish the conjectured scaling $\chi_\beta \sim A_\chi t^{-1}(\log t^{-1})^{1/3}$ and $\xi_\beta \sim A_{\xi}t^{-1/2}(\log t^{-1})^{1/6}$. | **Open** |
 
 ---
 

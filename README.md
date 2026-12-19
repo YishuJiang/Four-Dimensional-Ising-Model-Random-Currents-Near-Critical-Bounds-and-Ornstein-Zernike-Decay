@@ -1,4 +1,4 @@
-# Four-Dimensional-Ising-Model-Random-Currents-Near-Critical-Bounds-and-Ornstein-Zernike-Decay
+# 4 Dimensional Ising Model Random Currents Near Critical Bounds and Ornstein Zernike Decay
 
 > **Status & Disclaimer:** This repository contains work-in-progress research manuscripts and notes. The overall research direction, structure, and progression are designed by the author, while technical derivations and manuscript drafting were carried out with assistance from **GPT 6.3 astra** and **Gemini 4 neon**. **The arguments have not yet undergone complete line-by-line independent verification, nor have they been formally verified in Lean 4.** All results should currently be treated as preliminary drafts; corrections, counterexamples, and independent checks are welcome.
 
